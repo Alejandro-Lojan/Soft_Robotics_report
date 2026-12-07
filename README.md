@@ -10,11 +10,56 @@ Motion planning is formulated over a precomputed shape library dataset that conn
 
 ---
 
-## Repository Structure
+## How to Run the Repository
 
-```text
-├── EE631_Student_Lab_changes.ipynb   # Main Jupyter/Colab notebook with A* implementation & experiments
-├── EE631_Baseline_Lab.zip            # Required baseline environment, helper modules, and shape library data
-├── matlab/                           # MATLAB scripts generating the 3D robot structural & kinematic figures
-│   └── *.m                           # Scripts for fiber layout (straight & ±108° helical) and Cosserat rod model
-└── README.md
+### 1. Clone the Repository
+```bash
+git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
+cd <your-repo-name>
+
+```
+
+### 2. Run the Python Notebook (`EE631_Student_Lab_changes.ipynb`)
+
+`EE631_Baseline_Lab.zip` **must** be loaded and extracted before running the main experiment cells.
+
+#### Option A: Google Colab (Recommended)
+
+1. Upload `EE631_Student_Lab_changes.ipynb` to [Google Colab](https://colab.research.google.com/).
+2. In the left sidebar, click the **Files** icon (folder symbol) and upload `EE631_Baseline_Lab.zip` into the session root directory (`/content/`).
+3. Run the setup/unzip cell at the top of the notebook (or run `!unzip -q EE631_Baseline_Lab.zip` in a code cell) so the baseline modules and shape library data are accessible.
+4. Click **Runtime > Run all** to build the $k$-NN shape graph, execute Dijkstra and A* searches, and generate all results tables and trajectory plots.
+
+#### Option B: Local Jupyter Environment
+
+1. Ensure Python 3.8+ is installed along with the required scientific packages:
+```bash
+pip install numpy scipy matplotlib jupyter
+
+```
+
+
+2. Extract `EE631_Baseline_Lab.zip` directly into the same folder as `EE631_Student_Lab_changes.ipynb`:
+```bash
+unzip EE631_Baseline_Lab.zip
+
+```
+
+
+3. Launch Jupyter and open the notebook:
+```bash
+jupyter notebook EE631_Student_Lab_changes.ipynb
+
+```
+
+
+4. Run all cells from top to bottom (skipping any Colab-specific file-upload prompts if already extracted locally).
+
+### 3. Regenerate the 3D Figures in MATLAB (Optional)
+
+1. Open MATLAB and navigate to the folder containing the `.m` scripts.
+2. Open the desired script (fiber geometry or Cosserat rod model) and click **Run** to render the 3D figures.
+
+```
+
+```
