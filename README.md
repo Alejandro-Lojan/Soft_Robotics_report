@@ -1,6 +1,7 @@
-# Soft_Robotics_report
-EE631 Course project repository
+
+
 # Soft Robot Path Planning & Kinematic Modeling (EE631)
+EE631 Course project repository
 
 ## Overview
 Soft robots can bend continuously and reach confined spaces inaccessible to rigid manipulators, though their infinite degrees of freedom make modeling and control challenging. This repository contains the code, baseline dataset, and visualization scripts for a project studying an elephant-trunk-inspired soft robot arm actuated by three liquid crystal elastomer (LCE) fibers ($\gamma_1, \gamma_2, \gamma_3$). 
