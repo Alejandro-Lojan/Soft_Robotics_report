@@ -60,6 +60,4 @@ jupyter notebook EE631_Student_Lab_changes.ipynb
 1. Open MATLAB and navigate to the folder containing the `.m` scripts.
 2. Open the desired script (fiber geometry or Cosserat rod model) and click **Run** to render the 3D figures.
 
-```
 
-```
